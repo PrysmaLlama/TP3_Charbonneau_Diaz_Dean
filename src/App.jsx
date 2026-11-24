@@ -4,7 +4,7 @@ import './App.css'
 
 
 import InfoBox from './components/infoBox';
-import CanvasComp from './composants/canvas'
+import CanvasComp from './components/canvas'
 
 function App() {
 
