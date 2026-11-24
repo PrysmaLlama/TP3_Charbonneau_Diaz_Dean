@@ -10,7 +10,7 @@ function App() {
   
   const sketch = (p) => {
     p.setup = () => {
-      p.createCanvas(100, 100);
+      p.createCanvas(screen.width, screen.height);
     }
 
     p.draw = () => {
@@ -20,21 +20,24 @@ function App() {
   }
 
   useEffect(() => {
+    p5Ref.innerHTML = "";
+    console.log("test test" + p5Ref.current.innerHTML);
+    
     p5InstanceRef.current = new p5(sketch, p5Ref.current);
-    console.log("spawned");
 
     return () => {
       console.log(p5InstanceRef.current)
       p5InstanceRef.current.remove();
-      console.log("olg");
+
+      //p5Ref.innerHTML = "";
     }
   }, []);
 
 
   return (
-    <>
-      <div ref={p5Ref}></div>;
-    </>
+    //<>
+      <div ref={p5Ref}></div>
+    //</>
   )
 }
 
