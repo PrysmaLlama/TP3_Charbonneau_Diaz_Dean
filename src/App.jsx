@@ -4,6 +4,7 @@ import './App.css'
 
 
 import InfoBox from './components/infoBox';
+import CanvasComp from './components/canvas'
 
 function App() {
 
@@ -12,6 +13,9 @@ function App() {
 // David Diaz
   return (
     <>
+      <div className='container'>
+        <CanvasComp/>
+
       <InfoBox title= "Nébuleuse" description="Vaste nuage de gaz, de plasma et de poussières interstellaires dans l'espace. " />
       <InfoBox title= "Astéroïde" description="Petit corps céleste solide, composé de roches, de métaux et parfois de glaces, qui gravite autour du Soleil. " />
       <InfoBox title= "Lune" description="Astre rocheux qui sert de satellite naturel en orbite autour d'une planète, d'une planète naine ou d'un astéroïde" />
@@ -21,6 +25,7 @@ function App() {
       <InfoBox title= "Galaxie" description="Une galaxie est une immense structure cosmique regroupant des étoiles, des systèmes planétaires, du gaz, de la poussière interstellaire et de la matière noire, maintenus ensemble par la gravitation." />
       <InfoBox title= "Trou noir" description="Région de l'espace dont le champ gravitationnel est si intense que rien ne peut s'en échapper, pas même la lumière." />
       <InfoBox title= "Quasar" description="Noyau actif de galaxie extrêmement lumineux, alimenté par un trou noir supermassif entouré d'un disque de matière en rotation." />
+      </div>
     </>
   )
 }
