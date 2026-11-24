@@ -1,6 +1,7 @@
 /* David Diaz */
 
 .boxInfo {
+    position: absolute;
     background-color: rgb(14, 130, 175);
     width: 50%;
     height: 300px;

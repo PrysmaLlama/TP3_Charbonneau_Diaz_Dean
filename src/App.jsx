@@ -7,7 +7,7 @@ import InfoBox from './components/infoBox';
 
 function App() {
 
-  
+ 
 
 // David Diaz
   return (
