@@ -4,7 +4,7 @@ import './App.css'
 
 
 import InfoBox from './components/infoBox';
-import CanvasComp from './composants/canvas'
+import CanvasComp from './components/canvas'
 
 function App() {
 
@@ -13,6 +13,9 @@ function App() {
 // David Diaz
   return (
     <>
+      <div className="Container">
+        
+      </div>
       <CanvasComp/>
 
       <InfoBox title= "Nébuleuse" description="Vaste nuage de gaz, de plasma et de poussières interstellaires dans l'espace. " />
