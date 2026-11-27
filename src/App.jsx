@@ -13,15 +13,12 @@ function App() {
 // David Diaz
   return (
     <>
-<<<<<<< HEAD
       <div className="Container">
         
       </div>
       <CanvasComp/>
-=======
       <div className='container'>
         <CanvasComp/>
->>>>>>> ee89f40ccd294d9d83dc209ff82dc49b9d574e14
 
       <InfoBox title= "Nébuleuse" description="Vaste nuage de gaz, de plasma et de poussières interstellaires dans l'espace. " />
       <InfoBox title= "Astéroïde" description="Petit corps céleste solide, composé de roches, de métaux et parfois de glaces, qui gravite autour du Soleil. " />
