@@ -24,13 +24,11 @@ export default function CanvasComp() {
         let player = {};
         let velocity;
         let playerDirection = -1;
-        let playerMass = 1;
-        let playerSize = () => {
-            return playerMass * 20;
-        }
         let playerColor = 150;
 
         let testTimer = 0;
+
+        let baseSize = 20;
 
         p.setup = () => {
             // AJOUTER CE CODE POUR SUPPRIMER LES CANVAS EXISTANTS
@@ -45,7 +43,14 @@ export default function CanvasComp() {
                 pos : p.createVector(p.width / 2, p.height / 2), 
                 vel : velocity,
                 mass : 1,
-                size : 20
+                size : 2,
+                timer : 0,
+                stats : {
+                    speed : 1,
+                    health : 100,
+                    defense : 0.8,
+                    damage : 15
+                }
             };
         }
 
@@ -63,11 +68,11 @@ export default function CanvasComp() {
             //Carte
             drawMap();
             
+            //celestial bodies
+            CelestialBodies(p, player, p.deltaTime / 16.67, baseSize);
+
             //dessiner le joueur
             drawPlayer();
-
-            //celestial bodies
-            CelestialBodies(p, player, p.deltaTime / 16.67);
 
             p.pop();
             
@@ -87,7 +92,7 @@ export default function CanvasComp() {
         //Dessiner le joueur
         function drawPlayer() {
             p.fill(playerColor);
-            p.circle(player.pos.x, player.pos.y, playerSize());
+            p.circle(player.pos.x, player.pos.y, player.size * baseSize);
 
             p.push();
             p.scale(playerDirection, 1);
@@ -151,7 +156,7 @@ export default function CanvasComp() {
     p5InstanceRef.current = instance;
     // AJOUTER CE CODE POUR SUPPRIMER LES CANVAS EXISTANTS
 
-        return () => {
+    return () => {
       // AJOUTER CE CODE POUR SUPPRIMER LES CANVAS EXISTANTS
       removed = true;
       instance.remove();
