@@ -1,12 +1,12 @@
-import { useEffect, useState, useRef } from 'react'
+import { useEffect, useState, useRef, use } from 'react'
 import './App.css'
 
 
 
 import InfoBox from './components/infoBox';
-import CanvasComp from './components/canvas'
+import CanvasComp from './components/canvas';
 
-function App() {
+export default function App() {
 
  
 
@@ -28,6 +28,5 @@ function App() {
       </div>
     </>
   )
-}
 
-export default App
+}

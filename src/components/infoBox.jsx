@@ -1,14 +1,35 @@
 // David Diaz
+import gsap from 'gsap';
+import { useGSAP } from '@gsap/react';
+import { use, useRef } from 'react';
+gsap.registerPlugin(useGSAP);
+
 
 export default function InfoBox( props ) {
+
+const infoContainer = useRef();
+const infoBox = useRef();
+
+useGSAP(() => {
+    gsap.to(infoBox.current, {
+        x: 800,
+        duration: 2,
+    });
+}, [infoContainer])
+
+
+
+
     return (
-        <div className="boxInfo">
+        <div ref={infoContainer}>
+        <div className="boxInfo" ref={infoBox}>
             {props.image && <img className="infoImage" src="public/quasar.png" alt= 'quasar' />}
             <div className="spaceInfo">
                  <h2>{props.title}</h2>
                  <p>{props.description}</p>
             </div>
            
+        </div>
         </div>
     )
 }
