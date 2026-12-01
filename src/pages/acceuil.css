@@ -1,0 +1,16 @@
+/* David Diaz */
+
+#bodyAcceuil {
+    background-color: black;
+}
+
+.flexAcceuil {
+    display: flex;
+    justify-content: center;
+}
+
+.jouer {
+    font-size: 4rem;
+    align-self: center;
+
+}

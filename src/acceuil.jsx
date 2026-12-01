@@ -1,3 +1,4 @@
+// David Diaz
 import './App.css'
 
 export default function Acceuil() {
@@ -6,6 +7,13 @@ export default function Acceuil() {
 
 
    return(
-    <h1>yo</h1>
+    <body id='bodyAcceuil'>
+        <main>
+        <div className='flexAcceuil'>
+            <button className='jouer'>Jouer</button>
+        </div>
+    </main>
+    </body>
+    
    )
 } 
