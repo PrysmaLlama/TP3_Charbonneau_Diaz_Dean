@@ -12,7 +12,8 @@ const infoBox = useRef();
 
 useGSAP(() => {
     gsap.to(infoBox.current, {
-        x: 800,
+        x: 200,
+        opacity: 100,
         duration: 2,
     });
 }, [infoContainer])

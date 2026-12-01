@@ -1,34 +1,9 @@
-/* David Diaz */
+/* base */
+@import 'base/global.css';
 
-.container {
-    position: relative;
-}
+/* components */
+@import 'components/infoBox.css';
+@import 'components/death.css';
 
-.boxInfo {
-    position: absolute;
-    top: 0;
-    left: 0;
-    background-color: rgb(65, 112, 131);
-    border-radius: 50px;
-    width: 25%;
-    height: 40%;
-    font-size: 2rem;
-    z-index: 1000;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    align-items: center;
-}
+/* layouts */
 
-.infoImage {
-    width: 450px;
-    background-color: rgba(140, 155, 155, 0.548);
-    border-radius: 25px;
-    border: 10px rgba(76, 125, 216, 0.479) groove;
-}
-
-.spaceInfo {
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-}
