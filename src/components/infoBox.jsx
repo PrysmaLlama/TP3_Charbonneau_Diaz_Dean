@@ -1,4 +1,5 @@
 // David Diaz
+import { Link } from 'react-router';
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { use, useRef } from 'react';
@@ -26,7 +27,7 @@ useGSAP(() => {
         <div className="boxInfo" ref={infoBox}>
             {props.image && <img className="infoImage" src="public/quasar.png" alt= 'quasar' />}
             <div className="spaceInfo">
-                 <h2>{props.title}</h2>
+                 <h2><Link to="/acceuil">{props.title}</Link></h2>
                  <p>{props.description}</p>
             </div>
            

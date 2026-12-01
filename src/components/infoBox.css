@@ -8,7 +8,7 @@
     position: absolute;
     top: 0;
     left: 0;
-    background-color: rgb(65, 112, 131);
+    background-color: rgb(34, 34, 34);
     border-radius: 50px;
     width: 25%;
     height: 40%;
@@ -22,13 +22,14 @@
 
 .infoImage {
     width: 450px;
-    background-color: rgba(140, 155, 155, 0.548);
+    background-color: rgba(140, 155, 155, 0.171);
     border-radius: 25px;
-    border: 10px rgba(76, 125, 216, 0.479) groove;
+    border: 10px rgba(121, 145, 189, 0.349) groove;
 }
 
 .spaceInfo {
     display: flex;
     flex-direction: column;
     text-align: center;
+    color: white;
 }

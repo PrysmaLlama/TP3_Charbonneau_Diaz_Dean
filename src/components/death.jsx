@@ -14,6 +14,7 @@ useGSAP(() => {
         scale: 10,
         opacity: 0,
         duration: 3,
+    
     });
 }, [deathContainer]);
 
