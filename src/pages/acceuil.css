@@ -1,5 +1,8 @@
 /* David Diaz */
-
+#bodyHub {
+    overflow: hidden;
+}
+/* Image de fond */
 .backgroundContainer {
     position: relative;
     overflow: hidden;
@@ -14,6 +17,7 @@
     object-position: center top;
 }
 
+/* Flexbox des éléments principal de la page */
 .flexAcceuil {
     position: relative;
     height: 100vh;
@@ -25,9 +29,10 @@
     z-index: 10000000;
 }
 
-/* J'ai rechercher sur google comment faire un dégradé */
+/* Information principale de la page */
 .mainTitle {
     display: inline-block;
+    /* J'ai rechercher sur google comment faire un dégradé */
     background: linear-gradient(to top, #faf5f5, #9e73e4, #fffdfd);
     background-clip: text;
     color: transparent;
@@ -51,4 +56,23 @@
 .slogan {
     color: #fffdfd;
     font-size: 2rem;
+}
+
+/* Astres animé de la page */
+
+.astreContainer {
+    position: relative;
+    z-index: 1000;
+}
+
+.asteroid {
+    position: absolute;
+    width: 50vw;
+}
+
+.planet {
+    position: absolute;
+    width: 150vw;
+    right: 350px;
+
 }
