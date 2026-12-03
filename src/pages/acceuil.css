@@ -5,12 +5,38 @@
 }
 
 .flexAcceuil {
+    height: 100vh;
     display: flex;
-    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+/* J'ai rechercher sur google comment faire un dégradé */
+.mainTitle {
+    display: inline-block;
+    background: linear-gradient(to top, #faf5f5, #9e73e4, #fffdfd);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 6rem;
+    
 }
 
 .jouer {
+    width: 300px;
     font-size: 4rem;
-    align-self: center;
+    border-radius: 50px;
+    border-width: 10px;
+    border-color: rgb(156, 100, 202);
+    background-clip: text;
+    color: transparent;
 
+    cursor: pointer;
+}
+
+.slogan {
+    color: #fffdfd;
+    font-size: 2rem;
 }

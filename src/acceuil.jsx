@@ -1,4 +1,5 @@
 // David Diaz
+import { Link } from 'react-router';
 import './App.css'
 
 export default function Acceuil() {
@@ -10,7 +11,10 @@ export default function Acceuil() {
     <body id='bodyAcceuil'>
         <main>
         <div className='flexAcceuil'>
-            <button className='jouer'>Jouer</button>
+            <h1 className='mainTitle'>Cosmos <br /> Gourmand</h1>
+            <Link to='/'><button className='jouer'>Jouer</button></Link>
+            <h4 className='slogan'>Dévore. Grandis. Évolue.</h4>
+
         </div>
     </main>
     </body>
