@@ -1,16 +1,28 @@
 /* David Diaz */
 
-#bodyAcceuil {
-    background-color: black;
+.backgroundContainer {
+    position: relative;
+    overflow: hidden;
+}
+
+
+.backgroundAcceuil {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
 }
 
 .flexAcceuil {
+    position: relative;
     height: 100vh;
     display: flex;
     flex-wrap: wrap;
     flex-direction: column;
     align-items: center;
     justify-content: space-around;
+    z-index: 10000000;
 }
 
 /* J'ai rechercher sur google comment faire un dégradé */

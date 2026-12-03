@@ -8,7 +8,10 @@ export default function Acceuil() {
 
 
    return(
-    <body id='bodyAcceuil'>
+    <body>
+        <div className='backgroubdContainer'>
+            <img className='backgroundAcceuil' src="./space.jpg" alt="" />
+        </div>
         <main>
         <div className='flexAcceuil'>
             <h1 className='mainTitle'>Cosmos <br /> Gourmand</h1>
