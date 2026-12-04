@@ -51,6 +51,13 @@
     color: transparent;
 
     cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.jouer:hover {
+  transform: scale(1.1);
+  color: #9e73e4;
 }
 
 .slogan {
@@ -67,7 +74,8 @@
 
 .asteroid {
     position: absolute;
-    width: 50vw;
+    width: 40rem;
+    translate: 1700px -500px;
 }
 
 .planet {

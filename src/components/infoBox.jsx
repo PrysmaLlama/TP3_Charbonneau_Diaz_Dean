@@ -8,6 +8,8 @@ gsap.registerPlugin(useGSAP);
 
 export default function InfoBox( props ) {
 
+
+// Animation GSAP    
 const infoContainer = useRef();
 const infoBox = useRef();
 
@@ -21,7 +23,7 @@ useGSAP(() => {
 
 
 
-
+// Code HTML avec props
     return (
         <div ref={infoContainer}>
         <div className="boxInfo" ref={infoBox}>
