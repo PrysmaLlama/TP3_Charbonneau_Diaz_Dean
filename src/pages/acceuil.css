@@ -84,3 +84,13 @@
     right: 350px;
 
 }
+
+.galaxy {
+    position: absolute;
+    width: 40vw;
+    translate: 1300px -200px;
+
+    /* J'ai eu de la difficulté sur comment faire tourner la rotationZ avec GSAP, j'ai donc demandé à l'IA comment régler le problème */
+    --angle: 0deg;
+    transform: perspective(1000px) rotateY(-30deg) rotateX(60deg) rotateZ(var(--angle));
+}

@@ -14,6 +14,7 @@ const astreContainer = useRef();
 
 const asteroid = useRef();
 const planet = useRef();
+const galaxy = useRef();
 
 useGSAP(() => {
 
@@ -37,6 +38,17 @@ useGSAP(() => {
         repeat: -1,
         yoyo: true,
         ease: 'power1.inOut',
+    });
+  
+    // Animation de la galaxy
+    gsap.to(galaxy.current, {
+/* J'ai eu de la difficulté sur comment faire tourner la rotationZ avec GSAP, j'ai donc demandé à l'IA comment régler le problème */
+        '--angle': '360deg',
+
+        duration: 8,
+        repeat: -1,
+        repeatDelay: -1,
+        ease: 'sine.inOut',
     })
 }, [astreContainer])
 
@@ -45,6 +57,7 @@ useGSAP(() => {
         <div className='astreContainer' ref={astreContainer}>
             <img className='asteroid' ref={asteroid} src="./asteroide.png" alt="Image d'astéroide" />
             <img className='planet' ref={planet} src="./planet.png" alt="Image de planète bleue" />
+            <img className='galaxy' ref={galaxy} src="./galaxy.png" alt="Image d'une galaxie" />
 
 
 
