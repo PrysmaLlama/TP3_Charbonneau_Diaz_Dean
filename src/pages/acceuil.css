@@ -1,0 +1,96 @@
+/* David Diaz */
+#bodyHub {
+    overflow: hidden;
+}
+/* Image de fond */
+.backgroundContainer {
+    position: relative;
+    overflow: hidden;
+}
+
+
+.backgroundAcceuil {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+/* Flexbox des éléments principal de la page */
+.flexAcceuil {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    z-index: 10000000;
+}
+
+/* Information principale de la page */
+.mainTitle {
+    display: inline-block;
+    /* J'ai rechercher sur google comment faire un dégradé */
+    background: linear-gradient(to top, #faf5f5, #9e73e4, #fffdfd);
+    background-clip: text;
+    color: transparent;
+    text-align: center;
+    font-size: 6rem;
+    
+}
+
+.jouer {
+    width: 300px;
+    font-size: 4rem;
+    border-radius: 50px;
+    border-width: 10px;
+    border-color: rgb(156, 100, 202);
+    background-clip: text;
+    color: transparent;
+
+    cursor: pointer;
+
+    transition: transform 0.3s ease;
+}
+
+.jouer:hover {
+  transform: scale(1.1);
+  color: #9e73e4;
+}
+
+.slogan {
+    color: #fffdfd;
+    font-size: 2rem;
+}
+
+/* Astres animé de la page */
+
+.astreContainer {
+    position: relative;
+    z-index: 1000;
+}
+
+.asteroid {
+    position: absolute;
+    width: 40rem;
+    translate: 1700px -500px;
+}
+
+.planet {
+    position: absolute;
+    width: 150vw;
+    right: 350px;
+
+}
+
+.galaxy {
+    position: absolute;
+    width: 40vw;
+    translate: 1300px -200px;
+
+    /* J'ai eu de la difficulté sur comment faire tourner la rotationZ avec GSAP, j'ai donc demandé à l'IA comment régler le problème */
+    --angle: 0deg;
+    transform: perspective(1000px) rotateY(-30deg) rotateX(60deg) rotateZ(var(--angle));
+}
