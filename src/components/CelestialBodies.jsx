@@ -179,7 +179,7 @@ export default function CelestialBodies(p, player, dt, baseSize) {
             distSqr = distSqr.magSq();
             dir = dir.normalize();
 
-            if (distSqr <= gravConst / 7) {
+            if (distSqr <= (gravConst * player.size / 2) / 7) {
                 // console.log(`PLAYER IS CLOSE - dist to player : ${distSqr}`);
 
                 // apply damage when both can take damage

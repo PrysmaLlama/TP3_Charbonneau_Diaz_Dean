@@ -15,7 +15,7 @@ export default function CanvasComp() {
 
     const sketch = (p) => {
         let mapSize = 2000;
-        let backgroundColor = 200;
+        let backgroundColor = 25;
 
         let camX;
         let camY;
@@ -81,11 +81,11 @@ export default function CanvasComp() {
 
         //Dessine la carte, garde-la ici pour l'instant
         function drawMap() {
-            p.fill(200);
-            p.rect(0, 0, mapSize, mapSize);
+            // p.fill(200);
+            // p.rect(0, 0, mapSize, mapSize);
 
-            p.fill(125, 255, 10);
-            p.rect(p.width/2 + 20, p.height/2 + 20, 50, 50);
+            // p.fill(125, 255, 10);
+            // p.rect(p.width/2 + 20, p.height/2 + 20, 50, 50);
         }
 
         //Choses de joueur
