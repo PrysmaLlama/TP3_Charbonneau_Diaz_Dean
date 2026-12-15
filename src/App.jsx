@@ -6,8 +6,8 @@ import Asteroid from './components/asteroid';
 import InfoBox from './components/infoBox';
 import CanvasComp from './components/canvas';
 import Mort from './components/death';
-import Star from './components/star'
-
+import Star from './components/star';
+import Blackhole from "./components/blackhole";
 export default function App() {
 
  
@@ -31,6 +31,7 @@ export default function App() {
         <Asteroid/>
         <World/>
         <Star/>
+         <Blackhole/>
         </div>
     </>
   )
