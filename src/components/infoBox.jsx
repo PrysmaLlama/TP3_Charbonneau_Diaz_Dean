@@ -14,7 +14,7 @@ const infoBox = useRef();
 
 useGSAP(() => {
     gsap.to(infoBox.current, {
-        x: 200,
+        x: 0,
         opacity: 100,
         duration: 2,
     });
@@ -26,7 +26,7 @@ useGSAP(() => {
     return (
         <div ref={infoContainer}>
         <div className="boxInfo" ref={infoBox}>
-            {props.image && <img className="infoImage" src="public/quasar.png" alt= 'quasar' />}
+            <img className='infoImage' src={props.image} alt="Astres" />
             <div className="spaceInfo">
                  <h2>{props.title}</h2>
                  <p>{props.description}</p>
