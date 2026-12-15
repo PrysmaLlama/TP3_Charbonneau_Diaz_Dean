@@ -5,6 +5,7 @@ import World from './components/world';
 import Asteroid from './components/asteroid';
 import InfoBox from './components/infoBox';
 import CanvasComp from './components/canvas'
+import Star from './components/star'
 function App() {
 
   
@@ -27,6 +28,7 @@ function App() {
         <InfoBox title= "Quasar" description="Noyau actif de galaxie extrêmement lumineux, alimenté par un trou noir supermassif entouré d'un disque de matière en rotation." />
         <Asteroid/>
         <World/>
+        <Star/>
         </div>
     </>
   )

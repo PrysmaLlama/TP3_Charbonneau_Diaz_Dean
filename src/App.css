@@ -95,5 +95,60 @@ width: 200px;
         inset 8px 8px 20px rgba(255, 150, 90, 0.3),
         0 10px 25px rgba(0, 0, 0, 0.5);
 }
-
-
+/* samy */
+ 
+.Étoile {
+    width: 200px;
+    height: 200px;
+    position: relative;
+    border-radius: 50%;
+ 
+    background-color: #e87500;
+ 
+    box-shadow: 0 0 35px #ffae00;
+}
+ 
+.couche1 {
+    width: 180px;
+    height: 180px;
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    border-radius: 50%;
+ 
+    background-color: #ffae00;
+}
+ 
+.couche2 {
+    width: 150px;
+    height: 150px;
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    border-radius: 50%;
+ 
+    background-color: #ffcf32;
+}
+ 
+.couche {
+    width: 110px;
+    height: 110px;
+    position: absolute;
+    top: 45px;
+    left: 45px;
+    border-radius: 50%;
+ 
+    background-color: #ffe66d;
+}
+ 
+.noyau {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 65px;
+    left: 65px;
+    border-radius: 50%;
+ 
+    background-color: #fff7b0;
+}
+ 
