@@ -15,7 +15,7 @@
     width: 1920px;
     height: 1080px;
 }
-/* samy  forme de la comet */
+/* samy  forme de la comet fait avec https://css-generators.com/blob/*/
 .comet{
     z-index: 1500;
     position: absolute;
