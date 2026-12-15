@@ -11,17 +11,19 @@ import Star from './components/star'
 
 export default function App() {
 
- 
+  const [start, setStart] = useState (false);
 
 // David Diaz
   return (
     <>  
       
       <div className='container'>
-        <CanvasComp/>
+        {start && <Mort/>}
+        <CanvasComp setStart={setStart}/>
+        
 
        {/* Icone pour lien vers page d'acceuil */}
-      <Link to='/Acceuil'><img className='home' src="./home.png" alt="Maison avec planète" /></Link>
+        <Link to='/Acceuil'><img className='home' src="./home.png" alt="Maison avec planète" /></Link>
 
         <InfoBox title= "Nébuleuse" description="Vaste nuage de gaz, de plasma et de poussières interstellaires dans l'espace. " />
         <InfoBox title= "Astéroïde" description="Petit corps céleste solide, composé de roches, de métaux et parfois de glaces, qui gravite autour du Soleil. " />
@@ -32,9 +34,6 @@ export default function App() {
         <InfoBox title= "Galaxie" description="Une galaxie est une immense structure cosmique regroupant des étoiles, des systèmes planétaires, du gaz, de la poussière interstellaire et de la matière noire, maintenus ensemble par la gravitation." />
         <InfoBox title= "Trou noir" description="Région de l'espace dont le champ gravitationnel est si intense que rien ne peut s'en échapper, pas même la lumière." />
         <InfoBox image="quasar" title= "Quasar" description="Noyau actif de galaxie extrêmement lumineux, alimenté par un trou noir supermassif entouré d'un disque de matière en rotation." />
-        {/* <Asteroid/>
-        <World/>
-        <Star/> */}
         
         </div>
     </>

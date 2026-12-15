@@ -2,7 +2,7 @@ import React, { useRef, useState, useEffect } from "react"
 
 import p5 from 'p5'
 
-import Asteroid from './asteroid';
+import Mort from "./death";
 
 // Earth == standard
 let planetMass = 2;
@@ -85,6 +85,7 @@ function ApplyDamage(ent1, ent2) {
 function HandleDeath(winner, loser) {
     // make winner bigger
     winner.size += loser.size / 3;
+    winner.stats.health = winner.stats.baseHealth;
 
     let index = -1;
     if (moonArr.includes(loser)) {
@@ -101,7 +102,7 @@ function HandleDeath(winner, loser) {
 
 // physics calculations
 // spawn celestial bodies?
-export default function CelestialBodies(p, player, dt, baseSize) {
+export default function CelestialBodies(p, player, dt, baseSize, setStart) {
     spawnTimer -= p.deltaTime / 1000;
 
     // decrease players timer for taking damage
@@ -132,6 +133,7 @@ export default function CelestialBodies(p, player, dt, baseSize) {
             stats : {
                 speed : 1 * moonStatsBlueprint.speed,
                 health : 1 * moonStatsBlueprint.health,
+                baseHealth : 1 * moonStatsBlueprint.health,
                 defense : 1 * moonStatsBlueprint.defense,
                 damage : 1 * moonStatsBlueprint.damage
             },
@@ -193,6 +195,10 @@ export default function CelestialBodies(p, player, dt, baseSize) {
                     ApplyDamage(player, moon);
 
                     console.log(`Player health : ${player.stats.health}`);
+
+                    if (player.stats.health <= 0) {
+                        setStart(true);
+                    }
                 }
                 
             }
