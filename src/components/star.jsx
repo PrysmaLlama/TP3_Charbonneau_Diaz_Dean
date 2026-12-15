@@ -2,13 +2,14 @@
 
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
+import { useRef } from 'react';
 gsap.registerPlugin(useGSAP);
 
 export default function Star( props ) {
 
     
 const Étoile = useRef();
-const containerétoile = useref();
+const containerétoile = useRef();
     
     
     

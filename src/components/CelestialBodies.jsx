@@ -116,11 +116,15 @@ export default function CelestialBodies(p, player, dt, baseSize) {
         let newMoonMass = moonRand * moonBlueprint.mass;
         let newMoonSize = moonRand * moonBlueprint.size;
 
+        let playerRandMult = p.random(-3.0, 3.0);
+        let massMult = player.mass - playerRandMult;
+        let sizeMult = player.size - playerRandMult;
+
         let newMoon = {
             pos : p.createVector(spawnX, spawnY), 
             vel : p.createVector(0, 0), 
-            mass : newMoonMass, 
-            size : newMoonSize, 
+            mass : newMoonMass * (massMult <= 0 ? 1 : massMult), 
+            size : newMoonSize * (sizeMult <= 0 ? 1 : sizeMult), 
             gridId : 0,
             timer : 0,
             stats : {

@@ -8,7 +8,7 @@ import CanvasComp from './components/canvas';
 import Mort from './components/death';
 import Star from './components/star'
 
-function App() {
+export default function App() {
 
  
 
