@@ -1,6 +1,7 @@
 import { useEffect, useState, useRef, use } from 'react'
 import './App.css'
 
+import { Link } from 'react-router';
 import World from './components/world';
 import Asteroid from './components/asteroid';
 import InfoBox from './components/infoBox';
@@ -17,6 +18,9 @@ export default function App() {
       
       <div className='container'>
         <CanvasComp/>
+
+       {/* Icone pour lien vers page d'acceuil */}
+      <Link to='/Acceuil'><img className='home' src="./home.png" alt="Maison avec planète" /></Link>
 
       <InfoBox title= "Nébuleuse" description="Vaste nuage de gaz, de plasma et de poussières interstellaires dans l'espace. " />
       <InfoBox title= "Astéroïde" description="Petit corps céleste solide, composé de roches, de métaux et parfois de glaces, qui gravite autour du Soleil. " />

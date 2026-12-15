@@ -33,3 +33,20 @@
     text-align: center;
     color: white;
 }
+
+/* Icone pour lien vers page d'acceuil */
+.home {
+    position: absolute;
+  width: 200px;
+  left: 90%;
+  top: 70%;
+  border: 10px rgb(255, 255, 255) groove;
+  border-radius: 100px;
+
+  transition: transform 0.3s ease;
+
+}
+
+.home:hover {
+    transform: scale(1.1);
+}
