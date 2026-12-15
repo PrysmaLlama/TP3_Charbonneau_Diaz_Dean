@@ -25,9 +25,15 @@ export default function Asteroid(props) {
         });
     }, [containerasteroid])
 //composant de l'Ateroid
+    const styles = {
+        position: "absolute",
+        left: "50%",
+        top: "50%",
+        translate: "-50% -50%"
+    }
     return (
         <div ref={containerasteroid}>
-            <div className="comet" ref={comet}></div>
+            <div className="comet" ref={comet} style={styles}></div>
         </div>
     )
 }

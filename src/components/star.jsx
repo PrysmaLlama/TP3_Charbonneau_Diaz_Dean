@@ -6,6 +6,13 @@ import { useRef } from 'react';
 gsap.registerPlugin(useGSAP);
 
 export default function Star(props) {
+      const styles = {
+        position: "absolute",
+        left: "50%",
+        top: "50%",
+        translate: "-50% -50%",
+        scale: props.size * 0.125
+    }
 
 
   const Étoile = useRef();
@@ -34,7 +41,7 @@ export default function Star(props) {
 
 //composant qui forme l'étoile
     <div ref={containerétoile}>
-      <div className="Etoile" ref={Étoile}>
+      <div className="Etoile" style={styles} ref={Étoile}>
         <div className="couche1"></div>
         <div className="couche2"></div>
         <div className="couche"></div>
