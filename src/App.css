@@ -15,8 +15,9 @@
     width: 1920px;
     height: 1080px;
 }
-
+/* samy  forme de la comet */
 .comet{
+    z-index: 1500;
     position: absolute;
     top: 0;
     left: 0;
@@ -27,15 +28,11 @@
            width: 40px;
            height: 40px;
 }
-.comet1{
-     aspect-ratio: 1;
-  clip-path: shape(from 56.44% 96.32%,curve to 43.85% 95.23% with 50.00% 94.59%,smooth to 31.70% 93.99%,smooth to 22.77% 86.13%,smooth to 15.43% 76.33%,smooth to 7.63% 67.39%,smooth to 2.35% 56.13%,smooth to 4.68% 44.50%,smooth to 7.94% 32.07%,smooth to 12.12% 21.22%,smooth to 23.24% 15.62%,smooth to 34.00% 11.08%,smooth to 44.40% 6.96%,smooth to 56.03% 5.36%,smooth to 67.69% 7.31%,smooth to 77.05% 14.41%,smooth to 85.10% 23.23%,smooth to 93.26% 32.31%,smooth to 97.19% 43.69%,smooth to 95.03% 55.73%,smooth to 89.84% 66.38%,smooth to 83.02% 75.22%,smooth to 76.25% 84.81%,smooth to 68.12% 94.26%,smooth to 56.44% 96.32%);
-           background-color: gray;
-           width: 40px;
-           height: 40px;
-}
 
-.Planet{
+/* samy  forme de la planette*/
+.Planet{    position: absolute;
+    top: 0;
+    left: 0;
 width: 200px;
     height: 200px;
     aspect-ratio: 1;
@@ -57,61 +54,25 @@ width: 200px;
         0 10px 25px rgba(0, 0, 0, 0.5);
 }
 
-.Planet{
-width: 200px;
-    height: 200px;
-    aspect-ratio: 1;
-    border-radius: 50%;
 
-    background:
-        radial-gradient(
-            circle at 30% 25%,
-            #ffb46e 0%,
-            #d95732 25%,
-            #a52e20 55%,
-            #651b19 80%,
-            #260d12 100%
-        );
 
-    box-shadow:
-        inset -20px -15px 35px rgba(20, 0, 0, 0.8),
-        inset 8px 8px 20px rgba(255, 150, 90, 0.3),
-        0 10px 25px rgba(0, 0, 0, 0.5);
-}
 
-.Planet2{
-width: 200px;
-    height: 200px;
-    aspect-ratio: 1;
-    border-radius: 50%;
-
-    background:
-        radial-gradient(
-            circle at 30% 25%,
-            #f0e8e0 0%,
-            #c0c0c0 25%,
-            #a0a0a0 55%,
-            #525252 80%,
-            #1b1b1b 100%
-        );
-
-    box-shadow:
-        inset -20px -15px 35px rgba(20, 0, 0, 0.8),
-        inset 8px 8px 20px rgba(255, 150, 90, 0.3),
-        0 10px 25px rgba(0, 0, 0, 0.5);
-}
-/* samy */
+/* samy  l'étoile est divié en couche*/
  
-.Étoile {
+.Etoile {
+        position: absolute;
+    top: 0;
+    left: 0;
     width: 200px;
     height: 200px;
-    /* position: relative; */
+z-index: 1000;
     border-radius: 50%;
  
     background-color: #e87500;
  
     box-shadow: 0 0 35px #ffae00;
 }
+
  
 .couche1 {
     width: 180px;
