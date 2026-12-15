@@ -1,12 +1,17 @@
 import React, { useRef, useState, useEffect } from "react"
 
 import CelestialBodies from "./CelestialBodies";
+import Asteroid from "./asteroid";
+import Star from "./star";
 
 import p5 from 'p5'
 
-export default function CanvasComp() {
+export default function CanvasComp(props) {
   const p5Ref = useRef();
   const p5InstanceRef = useRef();
+
+  const [ply, setPly] = useState({});
+
   useEffect(() => {
     // AJOUTER CE CODE POUR SUPPRIMER LES CANVAS EXISTANTS
     const container = p5Ref.current;
@@ -47,7 +52,8 @@ export default function CanvasComp() {
                 timer : 0,
                 stats : {
                     speed : 1,
-                    health : 100,
+                    health : 10,
+                    baseHealth : 10,
                     defense : 0.8,
                     damage : 15
                 }
@@ -69,7 +75,7 @@ export default function CanvasComp() {
             drawMap();
             
             //celestial bodies
-            CelestialBodies(p, player, p.deltaTime / 16.67, baseSize);
+            CelestialBodies(p, player, p.deltaTime / 16.67, baseSize, props.setStart);
 
             //dessiner le joueur
             drawPlayer();
@@ -77,6 +83,8 @@ export default function CanvasComp() {
             p.pop();
             
             handleInput();
+
+            setPly({x: player.pos.x, y: player.pos.y, size: player.size});
         }
 
         //Dessine la carte, garde-la ici pour l'instant
@@ -92,7 +100,7 @@ export default function CanvasComp() {
         //Dessiner le joueur
         function drawPlayer() {
             p.fill(playerColor);
-            p.circle(player.pos.x, player.pos.y, player.size * baseSize);
+            // p.circle(player.pos.x, player.pos.y, player.size * baseSize);
 
             p.push();
             p.scale(playerDirection, 1);
@@ -166,6 +174,9 @@ export default function CanvasComp() {
   }, []);
 
   return (
-    <div ref={p5Ref}></div>
+    <div className="game-container" ref={p5Ref}>
+        {/* <Asteroid /> */}
+        <Star size={ply.size}/>
+    </div>
   )
 }

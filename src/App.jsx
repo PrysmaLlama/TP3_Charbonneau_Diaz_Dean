@@ -7,7 +7,7 @@ import Asteroid from './components/asteroid';
 import InfoBox from './components/infoBox';
 import CanvasComp from './components/canvas';
 import Mort from './components/death';
-import Star from './components/star'
+import Star from './components/star';
 
 // David Diaz
 // Permet d'avoir toutes les information de l'InfoBox dans une constante
@@ -70,7 +70,8 @@ const listesAstres = [
 
 export default function App() {
 
-// Voir ressource.txt
+   const [start, setStart] = useState (false);
+   // Voir ressource.txt
  const [nombresAffiches, setNombreAffiches] = useState(1);
 
  useEffect(() => {
@@ -88,11 +89,15 @@ export default function App() {
     <>  
       
       <div className='container'>
-        <CanvasComp/>
+        {start && <Mort/>}
+        <CanvasComp setStart={setStart}/>
+        
+
+        {/* // David Diaz */}
 
 
        {/* Icone pour lien vers page d'acceuil */}
-      <Link to='/Acceuil'><img className='home' src="./home.png" alt="Maison avec planète" /></Link>
+        <Link to='/Acceuil'><img className='home' src="./home.png" alt="Maison avec planète" /></Link>
 
          {/* David Diaz(Voir Ressource.txt) */}
         {listesAstres.slice(0, nombresAffiches).map((astre, index) =>(
