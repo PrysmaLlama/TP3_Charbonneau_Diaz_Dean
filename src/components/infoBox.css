@@ -7,13 +7,13 @@
 .boxInfo {
     position: absolute;
     top: 0;
-    left: 0;
-    background-color: rgb(34, 34, 34);
+    translate: -900px;
+    background-color: rgba(48, 50, 53, 0.452);
     border-radius: 50px;
-    width: 25%;
+    width: 38vw;
     padding-bottom: 5%;
     height: fit-content;
-    font-size: 2rem;
+    font-size: 1.5rem;
     z-index: 1000;
     display: flex;
     flex-direction: column;
@@ -22,7 +22,7 @@
 }
 
 .infoImage {
-    width: 450px;
+    width: 200px;
     background-color: rgba(140, 155, 155, 0.171);
     border-radius: 25px;
     border: 10px rgba(121, 145, 189, 0.349) groove;
@@ -33,4 +33,21 @@
     flex-direction: column;
     text-align: center;
     color: white;
+}
+
+/* Icone pour lien vers page d'acceuil */
+.home {
+    position: absolute;
+  width: 200px;
+  left: 90%;
+  top: 70%;
+  border: 10px rgb(255, 255, 255) groove;
+  border-radius: 100px;
+
+  transition: transform 0.3s ease;
+
+}
+
+.home:hover {
+    transform: scale(1.1);
 }

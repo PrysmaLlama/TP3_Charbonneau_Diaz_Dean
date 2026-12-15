@@ -11,19 +11,22 @@
 @import 'pages/acceuil.css';
 
 .comet{
+    position: absolute;
+    top: 0;
+    left: 0;
      aspect-ratio: 1;
   clip-path: shape(from 56.44% 96.32%,curve to 43.85% 95.23% with 50.00% 94.59%,smooth to 31.70% 93.99%,smooth to 22.77% 86.13%,smooth to 15.43% 76.33%,smooth to 7.63% 67.39%,smooth to 2.35% 56.13%,smooth to 4.68% 44.50%,smooth to 7.94% 32.07%,smooth to 12.12% 21.22%,smooth to 23.24% 15.62%,smooth to 34.00% 11.08%,smooth to 44.40% 6.96%,smooth to 56.03% 5.36%,smooth to 67.69% 7.31%,smooth to 77.05% 14.41%,smooth to 85.10% 23.23%,smooth to 93.26% 32.31%,smooth to 97.19% 43.69%,smooth to 95.03% 55.73%,smooth to 89.84% 66.38%,smooth to 83.02% 75.22%,smooth to 76.25% 84.81%,smooth to 68.12% 94.26%,smooth to 56.44% 96.32%);
            background-color: gray;
            width: 40px;
            height: 40px;
 }
-/* .comet1{
+.comet1{
      aspect-ratio: 1;
   clip-path: shape(from 56.44% 96.32%,curve to 43.85% 95.23% with 50.00% 94.59%,smooth to 31.70% 93.99%,smooth to 22.77% 86.13%,smooth to 15.43% 76.33%,smooth to 7.63% 67.39%,smooth to 2.35% 56.13%,smooth to 4.68% 44.50%,smooth to 7.94% 32.07%,smooth to 12.12% 21.22%,smooth to 23.24% 15.62%,smooth to 34.00% 11.08%,smooth to 44.40% 6.96%,smooth to 56.03% 5.36%,smooth to 67.69% 7.31%,smooth to 77.05% 14.41%,smooth to 85.10% 23.23%,smooth to 93.26% 32.31%,smooth to 97.19% 43.69%,smooth to 95.03% 55.73%,smooth to 89.84% 66.38%,smooth to 83.02% 75.22%,smooth to 76.25% 84.81%,smooth to 68.12% 94.26%,smooth to 56.44% 96.32%);
            background-color: gray;
            width: 40px;
            height: 40px;
-} */
+}
 
 .Planet{
 width: 200px;

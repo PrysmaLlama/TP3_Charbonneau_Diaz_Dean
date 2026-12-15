@@ -7,7 +7,7 @@ export default function Acceuil() {
 
 
 
-
+// Page d'acceuil
    return(
     <body id='bodyHub'>
         <CosmosHub />

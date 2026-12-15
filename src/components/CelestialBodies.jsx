@@ -2,6 +2,8 @@ import React, { useRef, useState, useEffect } from "react"
 
 import p5 from 'p5'
 
+import Asteroid from './asteroid';
+
 // Earth == standard
 let planetMass = 2;
 // mass -> 1 == 1x Earth
@@ -132,7 +134,7 @@ export default function CelestialBodies(p, player, dt, baseSize) {
                 health : 1 * moonStatsBlueprint.health,
                 defense : 1 * moonStatsBlueprint.defense,
                 damage : 1 * moonStatsBlueprint.damage
-            }
+            },
         };
         moonArr.push(newMoon);
     }
