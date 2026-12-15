@@ -1,5 +1,5 @@
 //samy
-
+//animation de l'étoile
 import gsap from 'gsap';
 import { useGSAP } from '@gsap/react';
 import { useRef } from 'react';
@@ -32,7 +32,7 @@ export default function Star(props) {
 
   return (
 
-
+//composant qui forme l'étoile
     <div ref={containerétoile}>
       <div className="Etoile" ref={Étoile}>
         <div className="couche1"></div>
