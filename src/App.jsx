@@ -1,14 +1,16 @@
-import { useEffect, useState, useRef } from 'react'
+import { useEffect, useState, useRef, use } from 'react'
 import './App.css'
 
 import World from './components/world';
 import Asteroid from './components/asteroid';
 import InfoBox from './components/infoBox';
-import CanvasComp from './components/canvas'
+import CanvasComp from './components/canvas';
+import Mort from './components/death';
 import Star from './components/star'
+
 function App() {
 
-  
+ 
 
 // David Diaz
   return (
@@ -32,6 +34,5 @@ function App() {
         </div>
     </>
   )
-}
 
-export default App
+}
