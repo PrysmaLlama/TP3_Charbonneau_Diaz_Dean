@@ -16,7 +16,7 @@ let moonArr = [];
 let spawnTimer = 0;
 let spawnTimerInt = 1;
 
-// physics formula
+// physics formule
 let gravConst = 10000; // normally -> 6.67430e-11
 let massMult = 25;
 
@@ -58,23 +58,23 @@ function ApplyDamage(ent1, ent2) {
         attacker = 1;
     }
 
-    // ent1 is greater
+    // ent1 est plus grand
     if (attacker == 0) {
-        // to attacker
+        // a l'attaqueur
         ent2.stats.health -= ent1.stats.damage;
-        // to receiver
+        // au recevoir
         ent1.stats.health -= (ent2.stats.damage * ent1.stats.defense);
     } else {
-        // to attacker
+        // a l'attaqueur
         ent1.stats.health -= ent2.stats.damage;
-        // to receiver
+        // au recevoir
         ent2.stats.health -= (ent1.stats.damage * ent2.stats.defense);
     }
 
-    // entity 2 died, make entity 1 bigger
+    // entity 2 est mort, fait en sorte que entity 1 est plus grand
     if (ent2.stats.health <= 0 && ent1.stats.health > 0) {
         HandleDeath(ent1, ent2);
-    } // entity 1 died, make entity 2 bigger
+    } // entity 1 est mort, fait en sorte que entity 2 est plus grand
     else if (ent1.stats.health <= 0 && ent2.stats.health > 0) {
         HandleDeath(ent2, ent1);
     }
@@ -83,7 +83,7 @@ function ApplyDamage(ent1, ent2) {
     ent2.timer = 0.5;
 }
 function HandleDeath(winner, loser) {
-    // make winner bigger
+    // fait en sorte que le gagnant est plus grand
     winner.size += loser.size / 3;
     winner.stats.health = winner.stats.baseHealth;
 
@@ -100,15 +100,14 @@ function HandleDeath(winner, loser) {
     console.log(`Moon array length : ${moonArr.length}`);
 }
 
-// physics calculations
-// spawn celestial bodies?
+// physique calculations
 export default function CelestialBodies(p, player, dt, baseSize, setStart) {
     spawnTimer -= p.deltaTime / 1000;
 
-    // decrease players timer for taking damage
+    // baisser timer du joueur pour dégat
     player.timer -= p.deltaTime / 1000;
 
-    // Create moons
+    // Créer moons
     if (spawnTimer <= 0 && moonArr.length < 25) {
         spawnTimer = spawnTimerInt;
 
@@ -149,11 +148,11 @@ export default function CelestialBodies(p, player, dt, baseSize, setStart) {
             moon.gridId = GetGridId(moon.pos.x, moon.pos.y);
             RegisterGridElem(moon.gridId, moon);
 
-            // reset timer for taking damage
+            // remettre timer pour dégat
             moon.timer -= p.deltaTime / 1000;
         });
 
-        // replace with just each chunk calc total force once per frame instead of per moon
+        // replacer avec juste chaque chunk calcule force totale une fois par frame au lieu de par moon
         moonArr.forEach(moon => {
             let elems = gridElems[moon.gridId];
 
@@ -164,8 +163,7 @@ export default function CelestialBodies(p, player, dt, baseSize, setStart) {
                     let dir = distSqr;
                     distSqr = distSqr.magSq();
                     dir = dir.normalize();
-                    
-                    // for some reason gravConst works
+
                     if (distSqr < gravConst * 2) distSqr = gravConst * 2;
                     
 
@@ -179,7 +177,7 @@ export default function CelestialBodies(p, player, dt, baseSize, setStart) {
                 });
             }
 
-            // player
+            // joueur
 
             let distSqr = p5.Vector.sub(player.pos, moon.pos); 
             let dir = distSqr;
@@ -188,9 +186,7 @@ export default function CelestialBodies(p, player, dt, baseSize, setStart) {
             dir = dir.normalize();
 
             if (distSqr <= (gravConst * player.size / 2) / 7) {
-                // console.log(`PLAYER IS CLOSE - dist to player : ${distSqr}`);
-
-                // apply damage when both can take damage
+                // applique dommage 
                 if (player.timer <= 0 && moon.timer <= 0) {
                     ApplyDamage(player, moon);
 
@@ -215,8 +211,6 @@ export default function CelestialBodies(p, player, dt, baseSize, setStart) {
 
             p.fill(100);
             p.circle(moon.pos.x, moon.pos.y, moon.size * baseSize);
-
-            // console.log(`Velocity : ${moon.vel}`);
         });
     }
 }

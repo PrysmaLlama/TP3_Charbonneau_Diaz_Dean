@@ -120,11 +120,11 @@ export default function CanvasComp(props) {
         }
         //mouvement du joueur
         function handleInput() {
-            // screen mouse coord to world coord
+            // screen mouse coord a world coord
             let worldMouseX = p.mouseX - p.width / 2 + player.pos.x;
             let worldMouseY = p.mouseY - p.height / 2 + player.pos.y;
 
-            // worldMouse instead of p.mouse
+            // worldMouse au lieu de p.mouse
             p.fill(255);
             p.circle(worldMouseX, worldMouseY, 20);
             p.fill(0);
