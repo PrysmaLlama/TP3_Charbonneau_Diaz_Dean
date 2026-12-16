@@ -6,6 +6,8 @@ import Star from "./star";
 
 import p5 from 'p5'
 
+/* KAITO */
+
 export default function CanvasComp(props) {
   const p5Ref = useRef();
   const p5InstanceRef = useRef();
@@ -175,7 +177,7 @@ export default function CanvasComp(props) {
 
   return (
     <div className="game-container" ref={p5Ref}>
-        {/* <Asteroid /> */}
+        <Asteroid size={ply.size * 2}/>
         <Star size={ply.size}/>
     </div>
   )

@@ -11,7 +11,8 @@ export default function Star(props) {
         left: "50%",
         top: "50%",
         translate: "-50% -50%",
-        scale: props.size * 0.125
+        scale: props.size * 0.125,
+        zIndex: 100
     }
 
 

@@ -4,6 +4,8 @@ import p5 from 'p5'
 
 import Mort from "./death";
 
+/* KAITO */
+
 // Earth == standard
 let planetMass = 2;
 // mass -> 1 == 1x Earth
