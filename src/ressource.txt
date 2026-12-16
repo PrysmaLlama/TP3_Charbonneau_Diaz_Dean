@@ -1,1 +1,2 @@
-Pour la boite d'infromation, J'ai demander a l'IA de m'aider pour les faire apparaitre au fur et et a mesure. J'ai fait tout le reste, son apparition a chaque 10 secondes est fait par l'IA, car je 
+David Diaz
+Pour les boite d'infromation, J'ai demander a l'IA de m'aider pour les faire apparaitre au fur et et a mesure. Il m'a donner la solution, mais c'est moi qui est écrit le code

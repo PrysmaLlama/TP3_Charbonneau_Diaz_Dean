@@ -70,8 +70,10 @@ const listesAstres = [
 
 export default function App() {
 
+  //David Diaz (Voir ressource.txt)
+
    const [start, setStart] = useState (false);
-   // Voir ressource.txt
+
  const [nombresAffiches, setNombreAffiches] = useState(1);
 
  useEffect(() => {
@@ -91,9 +93,6 @@ export default function App() {
       <div className='container'>
         {start && <Mort/>}
         <CanvasComp setStart={setStart}/>
-        
-
-        {/* // David Diaz */}
 
 
        {/* Icone pour lien vers page d'acceuil */}
