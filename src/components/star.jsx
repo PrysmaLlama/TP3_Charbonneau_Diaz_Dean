@@ -8,9 +8,9 @@ gsap.registerPlugin(useGSAP);
 export default function Star(props) {
       const styles = {
         position: "absolute",
-        left: "50%",
-        top: "50%",
-        translate: "-50% -50%",
+        left: "45.75%",
+        top: "42.5%",
+        translate: "-0% -0%",
         scale: props.size * 0.125,
         zIndex: 100
     }

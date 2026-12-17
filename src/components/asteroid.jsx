@@ -21,12 +21,12 @@ export default function Asteroid(props) {
     const containerasteroid = useRef();
 
     useGSAP(() => {
-        gsap.to(comet.current, {
+        gsap.fromTo(comet.current, { x: -200, rotation: 0 }, {
             rotation: -360,
             duration: 2,
             repeat: -1,
             
-            x: 0.1,
+            x: 200,
             yoyo: true,
             ease: "none",
 
