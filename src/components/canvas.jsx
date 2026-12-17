@@ -3,6 +3,7 @@ import React, { useRef, useState, useEffect } from "react"
 import CelestialBodies from "./CelestialBodies";
 import Asteroid from "./asteroid";
 import Star from "./star";
+import World from "./world";
 
 import p5 from 'p5'
 
@@ -177,7 +178,8 @@ export default function CanvasComp(props) {
 
   return (
     <div className="game-container" ref={p5Ref}>
-        <Asteroid size={ply.size * 2}/>
+        <Asteroid size={ply.size * .8}/>
+        <World size={ply.size * 0.4}/>
         <Star size={ply.size}/>
     </div>
   )
