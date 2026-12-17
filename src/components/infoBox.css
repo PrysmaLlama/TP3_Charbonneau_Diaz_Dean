@@ -6,6 +6,7 @@
 
 .boxInfo {
     position: absolute;
+    position: fixed;
     top: 0;
     translate: -900px;
     background-color: rgb(48, 50, 53);
@@ -38,16 +39,27 @@
 /* Icone pour lien vers page d'acceuil */
 .home {
     position: absolute;
-  width: 200px;
-  left: 90%;
-  top: 70%;
-  border: 10px rgb(255, 255, 255) groove;
-  border-radius: 100px;
-
+    position: fixed;
+  width: 12vw;
+  left: 87vw;
+  top: 78vh;
   transition: transform 0.3s ease;
 
 }
 
 .home:hover {
     transform: scale(1.1);
+}
+
+@media (width <=1000px) {
+    .boxInfo {
+        flex-direction: row;
+        width: 100%;
+    }
+
+    .home {
+        width: 35vw;
+        left: 60vw;
+        top: 75vh;
+    }
 }
