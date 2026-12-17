@@ -1,5 +1,7 @@
 /* David Diaz */
 
+/* CSS pour la boite d'information des astres */
+
 .container {
     position: relative;
 }
@@ -51,10 +53,17 @@
     transform: scale(1.1);
 }
 
+/* Adaptation pour version mobile */
 @media (width <=1000px) {
     .boxInfo {
         flex-direction: row;
-        width: 100%;
+        width: fit-content;
+        font-size: 1.2rem;
+    }
+
+    .infoImage {
+        width: 150px;
+        border: none;
     }
 
     .home {

@@ -22,7 +22,7 @@ useGSAP(() => {
 
 
 
-// Code HTML avec props
+// Code HTML avec props pour la boite d'information de chaque astres
     return (
         <div ref={infoContainer}>
         <div className="boxInfo" ref={infoBox}>

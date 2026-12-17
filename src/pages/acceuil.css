@@ -88,9 +88,27 @@
 .galaxy {
     position: absolute;
     width: 40vw;
-    translate: 1300px -200px;
+    translate: 160% -30%;
 
     /* J'ai eu de la difficulté sur comment faire tourner la rotationZ avec GSAP, j'ai donc demandé à l'IA comment régler le problème */
     --angle: 0deg;
     transform: perspective(1000px) rotateY(-30deg) rotateX(60deg) rotateZ(var(--angle));
+}
+
+/* Adaptation pour version mobile */
+@media (width <= 1000px) {
+    .asteroid {
+        width: 70vw;
+    }
+
+    .planet {
+        width: 160vw;
+        right: 100px;
+        top: 400px;
+    }
+
+    .galaxy {
+        width: 60vw;
+        translate: 90% -20%;
+    }
 }
